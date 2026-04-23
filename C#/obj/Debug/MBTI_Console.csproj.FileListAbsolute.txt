@@ -1,0 +1,6 @@
+F:\Workspace\CSharp\MBTI_Console\obj\Debug\MBTI_Console.csprojResolveAssemblyReference.cache
+F:\Workspace\CSharp\MBTI_Console\bin\Debug\MBTI_Console.exe.config
+F:\Workspace\CSharp\MBTI_Console\bin\Debug\MBTI_Console.exe
+F:\Workspace\CSharp\MBTI_Console\bin\Debug\MBTI_Console.pdb
+F:\Workspace\CSharp\MBTI_Console\obj\Debug\MBTI_Console.exe
+F:\Workspace\CSharp\MBTI_Console\obj\Debug\MBTI_Console.pdb
